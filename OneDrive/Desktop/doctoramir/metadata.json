@@ -1,0 +1,10 @@
+{
+  "name": "پزشک آمیری",
+  "description": "دستیار هوشمند و فوق‌تخصصی هوش مصنوعی پزشکی پزشک آمیری با تم مدرن آسمانی؛ ارائه مشاوره سلامت، تحلیل آزمایش‌های خون پاتولوژی و داروخانه دیجیتال تحت رهبری بهترین کادر پزشکان.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
